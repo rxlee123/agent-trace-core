@@ -1,5 +1,7 @@
 # AgentTrace Core
 
+[![CI](https://github.com/rxlee123/agent-trace-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rxlee123/agent-trace-core/actions/workflows/ci.yml)
+
 Check complete agent traces on a laptop or CI worker with Python 3.12+ and no runtime dependencies. MIT licensed. No telemetry or network calls.
 
 ```sh
