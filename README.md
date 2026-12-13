@@ -38,6 +38,12 @@ Validation covers the fields used here, unique span IDs within each trace, paren
 
 Run `python -m pip install pytest` then `python -m pytest -q` from this directory.
 
+## Try it without installing anything
+
+Try the same checks in your browser with the free [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
+
 ## More tools
 
 Browse the [RannyX developer tools](https://rxlee123.github.io/) or [Complete Suite Bundle — $39](https://rxlee3.gumroad.com/l/qklfjg). AgentTrace Pro Kit ($19) adds an interactive offline HTML viewer, regression replay and redaction. Product link coming after upload.
+
+[Free browser tool](https://rxlee123.github.io/tools/agent-trace-waterfall.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
