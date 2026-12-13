@@ -30,6 +30,10 @@ Use UTF-8 JSONL, one OTLP JSON Span or ExportTraceServiceRequest (`resourceSpans
 
 Validation covers the fields used here, unique span IDs within each trace, parent resolution and cycles. This is a local complete-trace profile, not full protobuf validation. Partial distributed exports with external parents fail. The parser holds the file in memory. Treat traces as sensitive.
 
+## Engineering Guide
+
+[Find the slow step in a multi-step agent tool loop](docs/guides/agent-trace-flamegraph-debugging.md) · [Run the example](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
+
 ## Development
 
 Run `python -m pip install pytest` then `python -m pytest -q` from this directory.
