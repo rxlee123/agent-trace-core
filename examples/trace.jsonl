@@ -1,0 +1,2 @@
+{"traceId":"11111111111111111111111111111111","spanId":"1111111111111111","name":"answer","startTimeUnixNano":"1000000","endTimeUnixNano":"101000000"}
+{"traceId":"11111111111111111111111111111111","spanId":"2222222222222222","parentSpanId":"1111111111111111","name":"lookup","startTimeUnixNano":"11000000","endTimeUnixNano":"61000000","attributes":[{"key":"agent.kind","value":{"stringValue":"tool"}}]}

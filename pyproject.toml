@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-trace-core"
+version = "0.1.0"
+requires-python = ">=3.12"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+agent-trace-core = "agent_trace_core.cli:main"
+
+[tool.setuptools]
+packages = ["agent_trace_core"]

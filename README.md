@@ -1,0 +1,39 @@
+# AgentTrace Core
+
+Check complete agent traces on a laptop or CI worker with Python 3.12+ and no runtime dependencies. MIT licensed. No telemetry or network calls.
+
+```sh
+python -m pip install .
+agent-trace-core validate examples/trace.jsonl
+agent-trace-core summary examples/trace.jsonl
+agent-trace-core timeline examples/trace.jsonl --width 30
+```
+
+```text
+|##############################|   100.000 ms 'answer'
+|   ###############            |    50.000 ms   'lookup'
+```
+
+`!` marks an error. Each row uses the same wall-clock scale. The summary counts all spans and sums reported tokens and USD across them. Record usage only on the billable calls to avoid double counting. Missing usage counts as zero. Validation failures exit 2.
+
+```python
+from agent_trace_core import load, summary, timeline
+
+rows = load("examples/trace.jsonl")
+print(summary(rows))
+print(*timeline(rows), sep="\n")
+```
+
+## Format
+
+Use UTF-8 JSONL, one OTLP JSON Span or ExportTraceServiceRequest (`resourceSpans` → `scopeSpans` → `spans`) per nonblank line. Each span needs `name`, nonzero hex `traceId` (32 characters) and `spanId` (16), plus `startTimeUnixNano` and `endTimeUnixNano` as decimal strings or integers. Optional `parentSpanId` references a span in the same trace, even on a later line. Numeric `status.code` 2 denotes an error. OTLP attributes `gen_ai.usage.input_tokens`, `gen_ai.usage.output_tokens` and `agent.cost_usd` supply usage. See the two-line example.
+
+Validation covers the fields used here, unique span IDs within each trace, parent resolution and cycles. This is a local complete-trace profile, not full protobuf validation. Partial distributed exports with external parents fail. The parser holds the file in memory. Treat traces as sensitive.
+
+## Development
+
+Run `python -m pip install pytest` then `python -m pytest -q` from this directory.
+
+## More tools
+
+Browse the [RannyX developer tools](https://rxlee123.github.io/) or [Complete Suite Bundle — $39](https://rxlee3.gumroad.com/l/qklfjg). AgentTrace Pro Kit ($19) adds an interactive offline HTML viewer, regression replay and redaction. Product link coming after upload.
