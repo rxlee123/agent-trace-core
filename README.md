@@ -36,6 +36,8 @@ Validation covers the fields used here, unique span IDs within each trace, paren
 
 [Find the slow step in a multi-step agent tool loop](docs/guides/agent-trace-flamegraph-debugging.md) · [Run the example](https://gist.github.com/rxlee123/19b337175333c36934224767084049de)
 
+Use [`otel_agent_trace_audit.py`](https://gist.github.com/rxlee123/be57248c9ad90f9885aee3e291ab5961) to check an OTLP JSON export for slow spans and estimate token costs. Run `python otel_agent_trace_audit.py --self-test` to try it without a trace file.
+
 ## Development
 
 Run `python -m pip install pytest` then `python -m pytest -q` from this directory.
