@@ -48,6 +48,8 @@ Try the same checks in your browser with the free [Agent Trace Waterfall](https:
 
 ## More tools
 
-Browse the [RannyX developer tools](https://rxlee123.github.io/) or [Complete Suite Bundle — $39](https://rxlee3.gumroad.com/l/qklfjg). AgentTrace Pro Kit ($19) adds an interactive offline HTML viewer, regression replay and redaction. Product link coming after upload.
+Browse the [RannyX developer tools](https://rxlee123.github.io/) or the [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg).
+
+For offline flamegraphs and comparisons between runs, get the [AgentTrace Pro Kit — $19](https://rxlee3.gumroad.com/l/bnngl). The [7-in-1 All-Access Suite — $49](https://rxlee3.gumroad.com/l/memccg) includes AgentTrace, PromptDiff and the five original kits.
 
 [Free browser tool](https://rxlee123.github.io/tools/agent-trace-waterfall.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
