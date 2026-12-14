@@ -5,10 +5,16 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agent-trace-core"
 version = "0.1.0"
+description = "Validate agent traces locally or in CI"
 requires-python = ">=3.12"
 readme = "README.md"
 license = {file = "LICENSE"}
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rxlee123/agent-trace-core"
+Repository = "https://github.com/rxlee123/agent-trace-core"
+Documentation = "https://rxlee123.github.io/"
 
 [project.scripts]
 agent-trace-core = "agent_trace_core.cli:main"
