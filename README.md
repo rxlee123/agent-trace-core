@@ -42,6 +42,8 @@ Run `python -m pip install pytest` then `python -m pytest -q` from this director
 
 ## Try it without installing anything
 
+Use [`agent-trace-mcp-server`](https://github.com/rxlee123/agent-trace-mcp-server) in your MCP client. [Official MCP Registry](https://registry.modelcontextprotocol.io/) ID: `io.github.rxlee123/agent-trace-mcp-server`.
+
 Try the same checks in your browser with the free [Agent Trace Waterfall](https://rxlee123.github.io/tools/agent-trace-waterfall.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
 
 ## More tools
